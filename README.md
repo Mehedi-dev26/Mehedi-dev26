@@ -2,12 +2,12 @@
 
   <!-- Header Banner -->
   <a href="https://mehedihassan.iam.bd">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=220&section=header&text=Mehedi%20Hasan&fontSize=65&fontAlignY=38&desc=Full-Stack%20Web%20Developer%20%7C%20IoT%20Engineer%20%7C%20Founder%20of%20Upnex%20IT&descFontSize=19&descAlignY=60&animation=fadeIn" width="100%" alt="Header Banner" />
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=220&section=header&text=Mehedi%20Hasan&fontSize=65&fontAlignY=38&desc=Full-Stack%20Vibe%20Coder%20%7C%20IoT%20Innovator%20%7C%20Founder%20of%20Upnex%20IT&descFontSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Header Banner" />
   </a>
 
   <!-- Animated Typing Bio -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Full-Stack+Architect+%7C+React+19%2C+TypeScript+%26+Next.js;IoT+Innovator+%7C+ESP32%2C+Radar+Systems+%26+Embedded+Tech;Founder+%26+CEO+at+Upnex+IT;Merging+Hardware+Intelligence+with+Modern+Web+Scalability" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=780&lines=Full-Stack+Vibe+Coder+%7C+Turning+Ideas+into+Code+with+Pure+Passion;Enthusiastic+Learner+%7C+Exploring+React+19%2C+Three.js+%26+Next.js;IoT+Innovator+%7C+ESP32%2C+Radar+Systems+%26+Embedded+Tech;Founder+%26+CEO+at+Upnex+IT+%7C+Building+Modern+Digital+Products" alt="Typing SVG" />
   </a>
 
   <br /><br />
@@ -26,13 +26,15 @@
 
 ### 👨‍💻 About Me
 
-Hello and welcome to my GitHub profile! I'm **Mehedi Hasan**, a **Full-Stack Web Developer**, **IoT & Hardware Innovator**, and the **Founder & CEO of [Upnex IT](https://github.com/Upnexit)** based in Bangladesh.
+Hello and welcome to my GitHub profile! I'm **Mehedi Hasan**, an enthusiastic **Full-Stack Vibe Coder**, passionate learner, **IoT & Hardware Innovator**, and the **Founder & CEO of [Upnex IT](https://github.com/Upnexit)** based in Bangladesh.
 
-I operate at the intersection of **hardware engineering** and **scalable software architecture**. With a background in Electrical Engineering, I specialize in engineering full-scale web platforms, 3D interactive web apps, and embedded IoT systems (ESP32, smart sensors, and micro-radar setups).
+🚀 **The Vibe Coding Philosophy:**
+As a modern vibe coder, I believe in building fast, experimenting fearlessly, and transforming creative thoughts into functional, production-ready software. I embrace the power of rapid prototyping, cutting-edge developer tools, and clean architectures to build experiences that feel alive.
 
+- 🌟 **Passionate Learner & Builder:** Constantly exploring, learning new paradigms, and sharpening my skills across both hardware and full-stack web software.
 - 🏢 **Entrepreneurship:** Founder of **Upnex IT** — crafting custom software solutions, ERPs, School & Hospital management suites, and cloud systems.
-- ⚡ **Software Craft:** Building fast, accessible, and reactive web applications with **React 19**, **Next.js**, **TypeScript**, **Three.js**, **Node.js**, and modern cloud stacks.
-- 📡 **Hardware & IoT Systems:** Designing custom micro-radar tracking systems, ESP32 Wi-Fi/Bluetooth automation modules, and real-time sensor telemetry dashboards.
+- ⚡ **Software & Vibe Stack:** Building fast, accessible, and reactive applications with **React 19**, **Next.js**, **TypeScript**, **Three.js / 3D graphics**, **Tailwind CSS**, and **Node.js**.
+- 📡 **Hardware & IoT Systems:** Innovating with **ESP32**, custom micro-radar systems (home & mini radars), Wi-Fi/Bluetooth telemetry, and microcontroller automation.
 - 🌐 **Live Portfolio:** [mehedihassan.iam.bd](https://mehedihassan.iam.bd/)
 
 ---
@@ -61,10 +63,10 @@ I operate at the intersection of **hardware engineering** and **scalable softwar
 
 | Domain | Technologies, Protocols & Frameworks |
 | :--- | :--- |
-| **Frontend & 3D** | `React 19`, `Next.js`, `TypeScript`, `Three.js / R3F`, `Tailwind CSS v4`, `Framer Motion`, `Vite` |
+| **Vibe & Frontend** | `React 19`, `Next.js`, `TypeScript`, `Three.js / R3F`, `Tailwind CSS v4`, `Framer Motion`, `Vite` |
 | **Backend & Cloud** | `Node.js`, `Express.js`, `REST APIs`, `GraphQL`, `PostgreSQL`, `MongoDB`, `Supabase`, `Docker` |
 | **IoT & Hardware** | `ESP32`, `Arduino`, `Mini Radar Systems`, `Home Radars`, `Wi-Fi/BLE Modules`, `C/C++`, `MQTT`, `WebSockets` |
-| **DevOps & Tools** | `Git`, `GitHub Actions`, `Linux CLI`, `VS Code`, `Bun`, `Figma`, `Vercel` |
+| **Workflow & Tools** | `Vibe Coding`, `Git`, `GitHub Actions`, `Linux CLI`, `VS Code`, `Bun`, `Figma`, `Vercel` |
 
 ---
 
@@ -138,5 +140,5 @@ I operate at the intersection of **hardware engineering** and **scalable softwar
 <br />
 
 <div align="center">
-  <sub>© 2026 <b><a href="https://github.com/Mehedi-dev26">Mehedi Hasan</a></b> — Full-Stack Developer & Founder of <b>Upnex IT</b> • All Rights Reserved</sub>
+  <sub>© 2026 <b><a href="https://github.com/Mehedi-dev26">Mehedi Hasan</a></b> — Full-Stack Vibe Coder & Founder of <b>Upnex IT</b> • All Rights Reserved</sub>
 </div>
